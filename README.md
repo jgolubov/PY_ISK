@@ -17,10 +17,9 @@ PDF output. Reports come out as .xlsx.
 
 One deliberate difference: in Excel, a taxon group that has a threshold but no complete screening could be labelled "High" by mistake. Here it shows "-".
 
-Isk python
-ZIP
+## For windows users
 
-Download the Isk python file that is currently zipped 
+Download the Isk python file that is currently zipped in the PY folder in this repository
 
 1. Install Python (one time)
 
@@ -75,8 +74,7 @@ For a desktop shortcut, right-click ISK.bat, choose Send to → Desktop (create 
 Windows may show a blue "Windows protected your PC" warning the first time, because the file was downloaded. Click More info → Run anyway.
 
 
-To use it on a Mac
-
+## For Mac users
 
 Install Python 3.13 from python.org, then double-click "Install Certificates.command" in the Python folder it opens.
 Unzip the new isk_python.zip and double-click ISK.command.
