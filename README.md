@@ -1,6 +1,6 @@
 # PY_ISK
 A Python language interphase for ISK (Invasive species screening kits)
-The system is an adaptation of the AISk screening tool developed by Vilizzi (2026) in Python programming language with a web based GUI. As the original version is system locked (only runs on windows with Excel and a windows specific VBA requirements) it was impossible to be used in other environments (MAC and Linux distributions) which severely limited its use. If used please refer to the original citation (see below) and references. 
+The system is an adaptation of the AISk screening tool developed by Vilizzi (2026) in Python programming language with a web based GUI. As the original version is system locked (only runs on windoze with Excel and a windoze specific VBA requirements) it was impossible to be used in other environments (MAC and Linux distributions) which severely limited its use. If used please refer to the original citation (see below) and references. This version in Python is solely for educational purposes for students to practice the questions without having the dependency on a specific system requirement. 
 
 
 I've converted the ISK v3.0.3 workbook to Python: a scoring engine, a command-line tool and a Streamlit web app (English only). The scores match the workbook's own formulas: 300 random screenings, 400 outcome cases and 100 confidence cases all give the same results as the original sheets. Formulas were recalculated in LibreOffice Calc.
